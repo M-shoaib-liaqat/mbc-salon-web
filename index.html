@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBC Friseur | Master Barber & Care Berlin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-antique: #fdfcf0;
+        --color-charcoal: #121212;
+        --color-bronze: #a68966;
+        --color-rich-black: #0a0a0a;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--color-rich-black);
+        color: var(--color-antique);
+        scroll-behavior: smooth;
+      }
+      h1, h2, h3, h4, .serif {
+        font-family: 'Bodoni Moda', serif;
+        letter-spacing: -0.01em;
+      }
+      .bronze-text { color: var(--color-bronze); }
+      .bronze-bg { background-color: var(--color-bronze); }
+      .bronze-border { border-color: var(--color-bronze); }
+      
+      .antique-bg { background-color: var(--color-antique); }
+      .antique-text { color: var(--color-charcoal); }
+
+      .grain-overlay {
+        position: fixed;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: url('https://www.transparenttextures.com/patterns/felt.png');
+        pointer-events: none;
+        opacity: 0.02;
+        z-index: 9999;
+      }
+
+      /* Transitions */
+      .page-transition {
+        transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar { width: 5px; }
+      ::-webkit-scrollbar-track { background: var(--color-rich-black); }
+      ::-webkit-scrollbar-thumb { background: var(--color-bronze); }
+
+      .classic-shadow {
+        shadow: 0 20px 50px rgba(0,0,0,0.5);
+      }
+      
+      .hero-vignette {
+        background: radial-gradient(circle, rgba(0,0,0,0) 0%, rgba(0,0,0,0.4) 100%);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div class="grain-overlay"></div>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

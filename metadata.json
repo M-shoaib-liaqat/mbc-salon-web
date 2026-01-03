@@ -1,0 +1,8 @@
+
+{
+  "name": "MBC Friseur - Luxury Hair & Style",
+  "description": "A premium, classic barbershop and hair salon website for MBC Friseur with an integrated AI style consultant and a robust booking system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
